@@ -1,0 +1,17 @@
+site_name: SASP Fase 1
+
+nav:
+  - Home: index.md
+  - SASP: sostenibilidad.md
+  - ODS: ods.md
+  - Reflexiones: reflexiones.md
+
+theme: 
+  name: readthedocs
+  color_mode: dark
+  nav_style: primary
+  hightlightjs: true
+  locale: es
+  titles_only: true
+  
+language: es
