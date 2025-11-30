@@ -7,8 +7,8 @@ nav:
   - Reflexiones: reflexiones.md
 
 theme: 
-  name: readthedocs
-  color_mode: dark
+  name: material
+  color_mode: light
   nav_style: primary
   hightlightjs: true
   locale: es
